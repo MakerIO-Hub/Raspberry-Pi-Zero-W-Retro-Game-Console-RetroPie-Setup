@@ -10,7 +10,7 @@ To make things easier, I've prepared an image file that you can download and ins
 
 I've prepared a RetroPie image file specifically for this project to make the installation process easier.
 
-**Download the prepared image from Google Drive:** [[Download Link](https://drive.google.com/file/d/1Wk4Xjyl62dZgggNTGYB_uSXipQ46dsfd/view?usp=drive_link)](https://drive.google.com/file/d/1Wk4Xjyl62dZgggNTGYB_uSXipQ46dsfd/view?usp=drive_link)
+**Download the prepared image from Google Drive:** (https://drive.google.com/file/d/1Wk4Xjyl62dZgggNTGYB_uSXipQ46dsfd/view?usp=drive_link)](https://drive.google.com/file/d/1Wk4Xjyl62dZgggNTGYB_uSXipQ46dsfd/view?usp=drive_link)
 
 👉 **DOWNLOAD RETROPIE IMAGE**
 
